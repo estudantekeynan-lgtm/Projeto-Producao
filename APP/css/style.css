@@ -102,6 +102,14 @@ nav .ativo:hover {
     background-repeat: no-repeat;
 }
 
+.Introducao h4 {
+    color: #ffffff;
+}
+
+.Introducao h4 span {
+    color: #1685d4;
+}
+
 .texto-introducao {
     max-width: 700px;
     margin-bottom: 65px;
@@ -139,7 +147,7 @@ nav .ativo:hover {
 .botao-introducao {
     display: inline-block;
     background-color: #0862A8;
-    color: rgb(10, 10, 10);
+    color: #ffffff;
     text-decoration: none;
     padding: 14px 25px;
     border-radius: 6px;
@@ -259,7 +267,7 @@ nav .ativo:hover {
 .texto-funcionalidade p {
     font-size: 15px;
     line-height: 1.8;
-    color: #070707;
+    color: #ffffff;
     margin: 0;
 }
 
