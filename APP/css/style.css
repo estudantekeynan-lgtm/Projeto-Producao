@@ -274,11 +274,21 @@ nav .ativo:hover {
 
 /* ALTERNANDO AS SEÇÕES */
 
-.produtos .imagem-funcionalidade {
+/* Cards ímpares: imagem à esquerda e texto à direita. */
+.funcionalidade:nth-child(odd) .imagem-funcionalidade {
+    order: 1;
+}
+
+.funcionalidade:nth-child(odd) .texto-funcionalidade {
     order: 2;
 }
 
-.produtos .texto-funcionalidade {
+/* Cards pares: texto à esquerda e imagem à direita. */
+.funcionalidade:nth-child(even) .imagem-funcionalidade {
+    order: 2;
+}
+
+.funcionalidade:nth-child(even) .texto-funcionalidade {
     order: 1;
 }
 
@@ -517,11 +527,16 @@ nav .ativo:hover {
         line-height: 1.7;
     }
 
-    .produtos .imagem-funcionalidade {
+    /* No celular, cada card volta a seguir a ordem imagem + texto. */
+    .funcionalidade .imagem-funcionalidade,
+    .funcionalidade:nth-child(even) .imagem-funcionalidade,
+    .funcionalidade:nth-child(odd) .imagem-funcionalidade {
         order: 1;
     }
 
-    .produtos .texto-funcionalidade {
+    .funcionalidade .texto-funcionalidade,
+    .funcionalidade:nth-child(even) .texto-funcionalidade,
+    .funcionalidade:nth-child(odd) .texto-funcionalidade {
         order: 2;
     }
 
